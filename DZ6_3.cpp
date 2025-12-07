@@ -9,12 +9,9 @@ int main()
 	std::cin >> value;
 
 	std::cout << "Числа Фибоначчи: ";
-	std::cout << fib(5) << std::endl;
-	std::cout << fib(4) << std::endl;
-	std::cout << fib(3);
-	//for (int i = 0; i < value; i++) {
-	//	std::cout << fib(i) << " ";
-	//}
+	for (int i = 0; i < value; i++) {
+		std::cout << fib(i) << " ";
+	}
 
 	return EXIT_SUCCESS;
 }
@@ -30,4 +27,5 @@ int fib(int value)
 	else {
 		return fib(value - 1) + fib(value - 2);
 	}
+
 }
